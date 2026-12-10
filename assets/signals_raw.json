@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T22:45:34Z",
+  "generated_at": "2026-12-10T01:55:29Z",
   "lookback_weeks": 8,
   "series": {
     "GASDESW": {
@@ -44,14 +44,6 @@
       "name": "WTI crude oil ($/bbl, daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-13",
-          "value": 95.39
-        },
-        {
-          "date": "2026-10-14",
-          "value": 96.34
-        },
         {
           "date": "2026-10-15",
           "value": 104.71
@@ -183,6 +175,26 @@
         {
           "date": "2026-12-01",
           "value": 86.72
+        },
+        {
+          "date": "2026-12-02",
+          "value": 87.39
+        },
+        {
+          "date": "2026-12-03",
+          "value": 84.71
+        },
+        {
+          "date": "2026-12-04",
+          "value": 85.15
+        },
+        {
+          "date": "2026-12-07",
+          "value": 83.58
+        },
+        {
+          "date": "2026-12-08",
+          "value": 84.21
         }
       ]
     },
@@ -190,14 +202,6 @@
       "name": "High-yield credit spread (%, daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-13",
-          "value": 3.16
-        },
-        {
-          "date": "2026-10-14",
-          "value": 3.25
-        },
         {
           "date": "2026-10-15",
           "value": 3.23
@@ -349,6 +353,10 @@
         {
           "date": "2026-12-07",
           "value": 3.63
+        },
+        {
+          "date": "2026-12-08",
+          "value": 3.6
         }
       ]
     },
@@ -356,14 +364,6 @@
       "name": "10Y-2Y Treasury spread (%, daily)",
       "direction": "higher",
       "observations": [
-        {
-          "date": "2026-10-13",
-          "value": 0.42
-        },
-        {
-          "date": "2026-10-14",
-          "value": 0.37
-        },
         {
           "date": "2026-10-15",
           "value": 0.33
@@ -511,6 +511,10 @@
         {
           "date": "2026-12-08",
           "value": 0.18
+        },
+        {
+          "date": "2026-12-09",
+          "value": 0.14
         }
       ]
     },
@@ -552,14 +556,6 @@
       "name": "VIX volatility index (daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-13",
-          "value": 15.27
-        },
-        {
-          "date": "2026-10-14",
-          "value": 16.87
-        },
         {
           "date": "2026-10-15",
           "value": 16.46
@@ -711,6 +707,10 @@
         {
           "date": "2026-12-07",
           "value": 23.26
+        },
+        {
+          "date": "2026-12-08",
+          "value": 21.83
         }
       ]
     }
