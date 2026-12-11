@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T01:55:29Z",
+  "generated_at": "2026-12-11T04:57:39Z",
   "lookback_weeks": 8,
   "series": {
     "GASDESW": {
@@ -44,10 +44,6 @@
       "name": "WTI crude oil ($/bbl, daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-15",
-          "value": 104.71
-        },
         {
           "date": "2026-10-16",
           "value": 108.21
@@ -203,10 +199,6 @@
       "direction": "lower",
       "observations": [
         {
-          "date": "2026-10-15",
-          "value": 3.23
-        },
-        {
           "date": "2026-10-16",
           "value": 3.31
         },
@@ -357,6 +349,10 @@
         {
           "date": "2026-12-08",
           "value": 3.6
+        },
+        {
+          "date": "2026-12-09",
+          "value": 3.65
         }
       ]
     },
@@ -364,10 +360,6 @@
       "name": "10Y-2Y Treasury spread (%, daily)",
       "direction": "higher",
       "observations": [
-        {
-          "date": "2026-10-15",
-          "value": 0.33
-        },
         {
           "date": "2026-10-16",
           "value": 0.35
@@ -515,6 +507,10 @@
         {
           "date": "2026-12-09",
           "value": 0.14
+        },
+        {
+          "date": "2026-12-10",
+          "value": 0.15
         }
       ]
     },
@@ -549,6 +545,10 @@
         {
           "date": "2026-11-28",
           "value": 181000.0
+        },
+        {
+          "date": "2026-12-05",
+          "value": 193000.0
         }
       ]
     },
@@ -556,10 +556,6 @@
       "name": "VIX volatility index (daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-15",
-          "value": 16.46
-        },
         {
           "date": "2026-10-16",
           "value": 19.99
@@ -711,6 +707,10 @@
         {
           "date": "2026-12-08",
           "value": 21.83
+        },
+        {
+          "date": "2026-12-09",
+          "value": 20.73
         }
       ]
     }
