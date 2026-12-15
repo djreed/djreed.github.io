@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:44:28Z",
+  "generated_at": "2026-12-15T09:06:02Z",
   "lookback_weeks": 8,
   "improving_count": 3,
   "total_count": 6,
@@ -12,10 +12,10 @@
       "state": "improving",
       "latest_date": "2026-12-07",
       "latest_value": 5.286,
-      "compare_date": "2026-10-19",
-      "compare_value": 6.276,
-      "change": -0.99,
-      "pct_change": -15.77
+      "compare_date": "2026-10-26",
+      "compare_value": 6.352,
+      "change": -1.066,
+      "pct_change": -16.78
     },
     {
       "id": "DCOILWTICO",
@@ -24,34 +24,34 @@
       "state": "improving",
       "latest_date": "2026-12-08",
       "latest_value": 84.21,
-      "compare_date": "2026-10-19",
-      "compare_value": 110.01,
-      "change": -25.8,
-      "pct_change": -23.45
+      "compare_date": "2026-10-20",
+      "compare_value": 107.89,
+      "change": -23.68,
+      "pct_change": -21.95
     },
     {
       "id": "BAMLH0A0HYM2",
       "name": "High-yield credit spread (%, daily)",
       "direction": "lower",
       "state": "worsening",
-      "latest_date": "2026-12-10",
-      "latest_value": 3.76,
-      "compare_date": "2026-10-19",
-      "compare_value": 3.29,
+      "latest_date": "2026-12-11",
+      "latest_value": 3.8,
+      "compare_date": "2026-10-20",
+      "compare_value": 3.33,
       "change": 0.47,
-      "pct_change": 14.29
+      "pct_change": 14.11
     },
     {
       "id": "T10Y2Y",
       "name": "10Y-2Y Treasury spread (%, daily)",
       "direction": "higher",
       "state": "worsening",
-      "latest_date": "2026-12-11",
+      "latest_date": "2026-12-14",
       "latest_value": 0.14,
-      "compare_date": "2026-10-19",
-      "compare_value": 0.38,
-      "change": -0.24,
-      "pct_change": -63.16
+      "compare_date": "2026-10-20",
+      "compare_value": 0.33,
+      "change": -0.19,
+      "pct_change": -57.58
     },
     {
       "id": "ICSA",
@@ -60,7 +60,7 @@
       "state": "volatile-improving",
       "latest_date": "2026-12-05",
       "latest_value": 193000.0,
-      "compare_date": "2026-10-17",
+      "compare_date": "2026-10-24",
       "compare_value": 195000.0,
       "change": -2000.0,
       "pct_change": -1.03
@@ -70,12 +70,12 @@
       "name": "VIX volatility index (daily)",
       "direction": "lower",
       "state": "volatile-worsening",
-      "latest_date": "2026-12-10",
-      "latest_value": 26.23,
-      "compare_date": "2026-10-19",
-      "compare_value": 18.44,
-      "change": 7.79,
-      "pct_change": 42.25
+      "latest_date": "2026-12-11",
+      "latest_value": 23.25,
+      "compare_date": "2026-10-20",
+      "compare_value": 17.31,
+      "change": 5.94,
+      "pct_change": 34.32
     }
   ]
 }

@@ -1,15 +1,11 @@
 {
-  "generated_at": "2026-12-12T04:44:28Z",
+  "generated_at": "2026-12-15T09:06:02Z",
   "lookback_weeks": 8,
   "series": {
     "GASDESW": {
       "name": "Retail diesel price ($/gal, weekly)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-19",
-          "value": 6.276
-        },
         {
           "date": "2026-10-26",
           "value": 6.352
@@ -44,10 +40,6 @@
       "name": "WTI crude oil ($/bbl, daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-19",
-          "value": 110.01
-        },
         {
           "date": "2026-10-20",
           "value": 107.89
@@ -194,10 +186,6 @@
       "name": "High-yield credit spread (%, daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-19",
-          "value": 3.29
-        },
         {
           "date": "2026-10-20",
           "value": 3.33
@@ -349,6 +337,10 @@
         {
           "date": "2026-12-10",
           "value": 3.76
+        },
+        {
+          "date": "2026-12-11",
+          "value": 3.8
         }
       ]
     },
@@ -356,10 +348,6 @@
       "name": "10Y-2Y Treasury spread (%, daily)",
       "direction": "higher",
       "observations": [
-        {
-          "date": "2026-10-19",
-          "value": 0.38
-        },
         {
           "date": "2026-10-20",
           "value": 0.33
@@ -507,6 +495,10 @@
         {
           "date": "2026-12-11",
           "value": 0.14
+        },
+        {
+          "date": "2026-12-14",
+          "value": 0.14
         }
       ]
     },
@@ -514,10 +506,6 @@
       "name": "Initial jobless claims (weekly)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-17",
-          "value": 195000.0
-        },
         {
           "date": "2026-10-24",
           "value": 195000.0
@@ -552,10 +540,6 @@
       "name": "VIX volatility index (daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-19",
-          "value": 18.44
-        },
         {
           "date": "2026-10-20",
           "value": 17.31
@@ -707,6 +691,10 @@
         {
           "date": "2026-12-10",
           "value": 26.23
+        },
+        {
+          "date": "2026-12-11",
+          "value": 23.25
         }
       ]
     }
