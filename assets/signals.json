@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:25:43Z",
+  "generated_at": "2026-12-18T17:03:16Z",
   "lookback_weeks": 8,
   "improving_count": 3,
   "total_count": 6,
@@ -24,34 +24,34 @@
       "state": "improving",
       "latest_date": "2026-12-15",
       "latest_value": 77.73,
-      "compare_date": "2026-10-22",
-      "compare_value": 104.27,
-      "change": -26.54,
-      "pct_change": -25.45
+      "compare_date": "2026-10-23",
+      "compare_value": 109.72,
+      "change": -31.99,
+      "pct_change": -29.16
     },
     {
       "id": "BAMLH0A0HYM2",
       "name": "High-yield credit spread (%, daily)",
       "direction": "lower",
-      "state": "worsening",
-      "latest_date": "2026-12-16",
-      "latest_value": 3.89,
-      "compare_date": "2026-10-22",
-      "compare_value": 3.4,
-      "change": 0.49,
-      "pct_change": 14.41
+      "state": "volatile-worsening",
+      "latest_date": "2026-12-17",
+      "latest_value": 3.71,
+      "compare_date": "2026-10-23",
+      "compare_value": 3.38,
+      "change": 0.33,
+      "pct_change": 9.76
     },
     {
       "id": "T10Y2Y",
       "name": "10Y-2Y Treasury spread (%, daily)",
       "direction": "higher",
-      "state": "volatile-worsening",
-      "latest_date": "2026-12-16",
-      "latest_value": 0.19,
-      "compare_date": "2026-10-22",
+      "state": "worsening",
+      "latest_date": "2026-12-17",
+      "latest_value": 0.18,
+      "compare_date": "2026-10-23",
       "compare_value": 0.31,
-      "change": -0.12,
-      "pct_change": -38.71
+      "change": -0.13,
+      "pct_change": -41.94
     },
     {
       "id": "ICSA",
@@ -69,13 +69,13 @@
       "id": "VIXCLS",
       "name": "VIX volatility index (daily)",
       "direction": "lower",
-      "state": "volatile-worsening",
-      "latest_date": "2026-12-16",
-      "latest_value": 23.77,
-      "compare_date": "2026-10-22",
-      "compare_value": 19.03,
-      "change": 4.74,
-      "pct_change": 24.91
+      "state": "flat",
+      "latest_date": "2026-12-17",
+      "latest_value": 20.38,
+      "compare_date": "2026-10-23",
+      "compare_value": 19.45,
+      "change": 0.93,
+      "pct_change": 4.78
     }
   ]
 }
