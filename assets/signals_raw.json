@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T18:02:08Z",
+  "generated_at": "2026-12-25T18:02:39Z",
   "lookback_weeks": 8,
   "series": {
     "GASDESW": {
@@ -44,10 +44,6 @@
       "name": "WTI crude oil ($/bbl, daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-29",
-          "value": 105.51
-        },
         {
           "date": "2026-10-30",
           "value": 107.56
@@ -202,10 +198,6 @@
       "name": "High-yield credit spread (%, daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-29",
-          "value": 3.26
-        },
         {
           "date": "2026-10-30",
           "value": 3.44
@@ -369,10 +361,6 @@
       "direction": "higher",
       "observations": [
         {
-          "date": "2026-10-29",
-          "value": 0.37
-        },
-        {
           "date": "2026-10-30",
           "value": 0.38
         },
@@ -519,6 +507,10 @@
         {
           "date": "2026-12-23",
           "value": 0.17
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0.19
         }
       ]
     },
@@ -564,10 +556,6 @@
       "name": "VIX volatility index (daily)",
       "direction": "lower",
       "observations": [
-        {
-          "date": "2026-10-29",
-          "value": 17.2
-        },
         {
           "date": "2026-10-30",
           "value": 19.42
